@@ -1,0 +1,27 @@
+import type { Product } from "@/types/product";
+
+const sellers = {
+  siam: { name: "สยามพุทธศิลป์", location: "กรุงเทพฯ", rating: 4.9, verified: true },
+  rakang: { name: "เรือนพระระฆัง", location: "นนทบุรี", rating: 4.8, verified: true },
+  thaksin: { name: "ทักษิณพระเครื่อง", location: "สงขลา", rating: 4.9, verified: true },
+  isan: { name: "บารมีอีสาน", location: "นครราชสีมา", rating: 4.7, verified: true },
+};
+
+export const products: Product[] = [
+  { id: "1", name: "พระสมเด็จวัดระฆัง รุ่นอนุสรณ์", slug: "somdej-wat-rakang-2515", category: "พระสมเด็จ", temple: "วัดระฆังโฆสิตาราม", master: "สมเด็จพระพุฒาจารย์โต", year: 2515, material: "เนื้อผง", price: 12500, images: ["/images/amulet-somdej.png", "/images/hero-amulets.png"], description: "พระสมเด็จพิมพ์งดงาม สภาพเดิม ผิวธรรมชาติ พร้อมประวัติที่มาตรวจสอบได้", certificate: true, seller: sellers.rakang, rating: 4.9, favoriteCount: 234, badge: "รับประกัน" },
+  { id: "2", name: "หลวงปู่ทวด รุ่นเลื่อนสมณศักดิ์", slug: "luang-pu-thuad", category: "พระเกจิ", temple: "วัดช้างให้", master: "หลวงปู่ทวด", year: 2508, material: "เนื้อทองแดง", price: 18900, images: ["/images/amulet-bronze.png", "/images/hero-amulets.png"], description: "พุทธศิลป์สง่างาม ผิวเหรียญเดิม เก็บรักษาอย่างดี เหมาะสำหรับนักสะสม", certificate: true, seller: sellers.thaksin, rating: 5, favoriteCount: 187, badge: "ยอดนิยม" },
+  { id: "3", name: "เหรียญหลวงพ่อคูณ รุ่นสร้างบารมี", slug: "luang-phor-koon", category: "พระเหรียญ", temple: "วัดบ้านไร่", master: "หลวงพ่อคูณ", year: 2519, material: "เนื้อเงิน", price: 8500, images: ["/images/amulet-medal.png", "/images/hero-amulets.png"], description: "เหรียญรุ่นสร้างบารมี รายละเอียดคมชัด สภาพสวย พร้อมกล่องเดิม", certificate: true, seller: sellers.isan, rating: 4.8, favoriteCount: 142, badge: "มาใหม่" },
+  { id: "4", name: "พระปิดตาหลวงปู่โต๊ะ พิมพ์นิยม", slug: "pidta-lp-toh", category: "พระปิดตา", temple: "วัดประดู่ฉิมพลี", master: "หลวงปู่โต๊ะ", year: 2521, material: "เนื้อผงเกสร", price: 25000, images: ["/images/amulet-somdej.png"], description: "พระปิดตาพิมพ์นิยม มวลสารชัดเจน ผ่านการตรวจสอบเบื้องต้น", certificate: true, seller: sellers.siam, rating: 4.9, favoriteCount: 301, badge: "หายาก" },
+  { id: "5", name: "เหรียญหลวงปู่ศุข รุ่นบูรณะ", slug: "lp-suk-medal", category: "พระเหรียญ", temple: "วัดปากคลองมะขามเฒ่า", master: "หลวงปู่ศุข", year: 2536, material: "เนื้อนวโลหะ", price: 15900, images: ["/images/amulet-medal.png"], description: "เหรียญนวโลหะผิวรุ้ง บล็อกคม เลี่ยมกรอบพร้อมบูชา", certificate: true, seller: sellers.siam, rating: 4.7, favoriteCount: 96, badge: "รับประกัน" },
+  { id: "6", name: "พระกริ่งวัดสุทัศน์ รุ่นมหามงคล", slug: "kring-wat-suthat", category: "พระกริ่ง", temple: "วัดสุทัศน์เทพวราราม", master: "สมเด็จพระสังฆราชแพ", year: 2538, material: "เนื้อนวโลหะ", price: 32000, images: ["/images/amulet-bronze.png"], description: "พระกริ่งเทหล่อแบบโบราณ เสียงกริ่งใส พุทธศิลป์ประณีต", certificate: true, seller: sellers.siam, rating: 5, favoriteCount: 211, badge: "ยอดนิยม" },
+  { id: "7", name: "พระสมเด็จบางขุนพรหม รุ่นเสาร์ห้า", slug: "somdej-bangkhunphrom", category: "พระสมเด็จ", temple: "วัดใหม่อมตรส", master: "คณะสงฆ์วัดใหม่อมตรส", year: 2536, material: "เนื้อผง", price: 7800, images: ["/images/amulet-somdej.png"], description: "พิมพ์ใหญ่ เนื้อจัด มวลสารมงคลครบถ้วน", certificate: false, seller: sellers.rakang, rating: 4.7, favoriteCount: 88, badge: "มาใหม่" },
+  { id: "8", name: "เหรียญหลวงพ่อเดิม รูปไข่", slug: "lp-doem-oval", category: "พระเหรียญ", temple: "วัดหนองโพ", master: "หลวงพ่อเดิม", year: 2482, material: "เนื้อทองแดง", price: 22500, images: ["/images/amulet-medal.png"], description: "เหรียญรูปไข่ย้อนยุค ผิวไฟเดิม รายละเอียดใบหน้าชัด", certificate: true, seller: sellers.siam, rating: 4.9, favoriteCount: 165, badge: "หายาก" },
+  { id: "9", name: "พระผงของขวัญ วัดปากน้ำ", slug: "wat-paknam", category: "พระสมเด็จ", temple: "วัดปากน้ำภาษีเจริญ", master: "หลวงพ่อสด", year: 2534, material: "เนื้อผง", price: 6900, images: ["/images/amulet-somdej.png"], description: "พระผงของขวัญพิมพ์สี่เหลี่ยม เนื้อขาวนวล พร้อมตลับ", certificate: false, seller: sellers.rakang, rating: 4.6, favoriteCount: 74 },
+  { id: "10", name: "พระชัยวัฒน์ รุ่นสมปรารถนา", slug: "chaiwat-somprathana", category: "พระกริ่ง", temple: "วัดบวรนิเวศวิหาร", master: "สมเด็จพระญาณสังวร", year: 2542, material: "เนื้อทองเหลือง", price: 11800, images: ["/images/amulet-bronze.png"], description: "ขนาดกะทัดรัด หล่อเต็มองค์ ผิวเดิมสวย", certificate: true, seller: sellers.siam, rating: 4.8, favoriteCount: 109, badge: "รับประกัน" },
+  { id: "11", name: "เหรียญหลวงพ่อเงิน รุ่นเมตตา", slug: "lp-ngern-metta", category: "พระเหรียญ", temple: "วัดบางคลาน", master: "หลวงพ่อเงิน", year: 2537, material: "เนื้ออัลปาก้า", price: 9200, images: ["/images/amulet-medal.png"], description: "เหรียญปั๊มคมชัด สภาพไม่ผ่านการใช้ ผิวสะอาด", certificate: true, seller: sellers.isan, rating: 4.8, favoriteCount: 121 },
+  { id: "12", name: "พระรอดมหาวัน รุ่นมหาลาภ", slug: "phra-rod-mahalap", category: "พระยอดนิยม", temple: "วัดมหาวัน", master: "ครูบาเจ้าศรีวิชัย", year: 2535, material: "เนื้อดิน", price: 7600, images: ["/images/amulet-bronze.png"], description: "พิมพ์พระรอด เนื้อดินเผา สีธรรมชาติ สภาพสมบูรณ์", certificate: false, seller: sellers.thaksin, rating: 4.6, favoriteCount: 83, badge: "มาใหม่" },
+];
+
+export const formatPrice = (price: number) => `฿${price.toLocaleString("th-TH")}`;
+
+export const getProduct = (id: string) => products.find((product) => product.id === id || product.slug === id);

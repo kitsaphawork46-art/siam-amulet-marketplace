@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #c69b3c;
+  --gold-dark: #8b6518;
+  --gold-soft: #f5e7b2;
+  --ink: #28251f;
+  --muted: #766f62;
+  --cream: #fffcf5;
+  --brown: #201a12;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Noto Sans Thai", "IBM Plex Sans Thai", Tahoma, Arial, sans-serif;
+  overflow-x: hidden;
+}
+button, input, select, textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+::selection { background: var(--gold-soft); color: var(--brown); }
+
+.container-shell { width: min(1180px, calc(100% - 32px)); margin-inline: auto; }
+.text-balance { text-wrap: balance; }
+.focus-ring:focus-visible { outline: 3px solid rgba(198,155,60,.3); outline-offset: 3px; }
+.gold-button {
+  display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 8px;
+  border-radius: 10px; background: var(--gold); padding: 0 20px; color: #17120c;
+  font-weight: 700; box-shadow: 0 8px 24px rgba(139,101,24,.16); transition: .2s ease;
+}
+.gold-button:hover { background: #d7b45b; transform: translateY(-1px); }
+.outline-button {
+  display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 8px;
+  border: 1px solid #d8d2c6; border-radius: 10px; padding: 0 20px; font-weight: 650;
+  background: rgba(255,255,255,.82); transition: .2s ease;
+}
+.outline-button:hover { border-color: var(--gold); color: var(--gold-dark); }
+.eyebrow { color: var(--gold-dark); font-size: .78rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.section-title { font-size: clamp(1.65rem, 2.5vw, 2.35rem); font-weight: 700; letter-spacing: -.03em; }
+.thai-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(166,124,0,.14) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+.soft-card { border: 1px solid #e8e2d8; background: #fff; border-radius: 16px; }
+.fade-up { animation: fade-up .65s ease both; }
+@keyframes fade-up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
