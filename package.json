@@ -1,5 +1,5 @@
 {
-  "name": "siam-amulet-marketplace",
+  "name": "phra-hub",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -23,3 +23,4 @@
     "typescript": "^7.0.2"
   }
 }
+
